@@ -1,0 +1,5 @@
+pip install numpy pandas scikit-learn
+pip install lightgbm matplotlib
+
+verification:
+python -c "import numpy, pandas, sklearn; print('Stack ready!')"
